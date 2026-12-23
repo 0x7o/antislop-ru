@@ -12,6 +12,10 @@
   <a href="references/genres.md">Посмотреть примеры</a>
 </p>
 
+<p align="center">
+  <a href="https://thepile.zip/artifact/p-e1365d484b156c94f52237c5"><img src="https://thepile.zip/badge/artifact/p-e1365d484b156c94f52237c5.svg" alt="Антислоп на The Pile"></a>
+</p>
+
 ## Как план превратился в обещание
 
 Представьте, что вы попросили ИИ сократить письмо гостям кафе.
